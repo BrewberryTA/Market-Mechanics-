@@ -1206,6 +1206,20 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
       <div class="co-t">SMC gives retail a framework for reading the fingerprints of the mechanics you now understand. You are not predicting the future — you are reading the evidence of what institutions, market makers, and algorithmic systems have already done. The patterns are not arbitrary shapes. They are the visible consequence of the system you just spent nine modules learning.</div>
     </div>
 
+    <!-- VIDEO: MARKET VS LIMIT ORDERS -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">Who Actually Moves Price? Market vs Limit Orders</div>
+      <p class="bt">Market orders pick the direction. Limit orders decide how far price can go. This video walks through the mechanics, then shows two real BTC moves from Nov 30 and Dec 3, 2026: a sweep that got absorbed, and a sweep that broke the range.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video id="mvl-video" src="media/market-vs-limit-orders.mp4" poster="media/market-vs-limit-orders-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Market vs limit orders, with two real BTC moves from Nov 30 and Dec 3, 2026"></video>
+      </div>
+      <div class="cs-notes">Data: Binance BTCUSDT spot candles with taker buy/sell volume (1h and 15m, UTC). Order-book graphics are illustrative, because historical book depth is not in candle data. Research: Cont, Kukanov &amp; Stoikov (2014); Silantyev (2019).</div>
+      <script>
+      (function(){var v=document.getElementById('mvl-video');if(!v||!('IntersectionObserver' in window))return;
+      new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>0.6){var p=v.play();if(p&&p.catch)p.catch(function(){});}else if(!v.paused){v.pause();}});},{threshold:[0,0.6]}).observe(v);})();
+      </script>
+    </div>
+
     <!-- CASE STUDY: OCT 14 2026 BTC SHORT -->
     <style>
     .cs-wrap{margin:34px 0 8px;}
