@@ -476,6 +476,16 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
       <span style="font-size:23px;color:var(--text3);">Source: SEC Press Release 2024-166 · DOJ announcement · CoinGeek detailed reporting · Official charges: Gotbit, ZM Quant, CLS Global, MyTrade</span></div>
     </div>
 
+    <!-- VIDEO: SPOOFING, SHOWN ON THE ORDER BOOK -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">Spoofing, Shown on the Order Book</div>
+      <p class="bt">How a fake wall works: post size you never intend to fill, let others react, sell into it, then pull it.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video class="mm-video" src="media/module-01-spoofing.mp4" poster="media/module-01-spoofing-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Animated order book showing spoofing, plus the Coscia and Sarao cases"></video>
+      </div>
+      <div class="cs-notes">Order-book graphics are illustrative. Sources: Congressional Research Service legal sidebar (Dec 2015); U.S. Department of Justice press release (Nov 2016).</div>
+    </div>
+
     <div class="sub">The Algorithm Layer — How Bots Drive Price to Specific Levels</div>
     <p class="bt">Most trading in liquid crypto markets is widely believed to be automated, though the exact share has not been measured. That alone is significant. What matters more is understanding the specific named strategies these algorithms use — because three of them directly produce the chart patterns you are trying to trade, and two of them are documented in criminal court records.</p>
 
@@ -765,6 +775,16 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
         <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;"><div style="width:100%;background:#7f1d1d;border-radius:8px 8px 0 0;height:190px;display:flex;align-items:flex-start;justify-content:center;padding-top:10px;"><span style="font-size:11px;color:#fff;font-weight:700;text-align:center;">$125K<br>MAX on<br>Binance</span></div><div style="font-family:var(--FM);font-size:11px;color:var(--red);margin-top:5px;text-align:center;">125x</div></div>
       </div>
     </div>
+    <!-- VIDEO: LEVERAGE IN MOTION -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">Leverage in Motion</div>
+      <p class="bt">What $1,000 controls at each leverage level, how close each liquidation sits, and why your stop distance sets your minimum leverage.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video class="mm-video" src="media/module-02-leverage.mp4" poster="media/module-02-leverage-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Animated leverage and liquidation levels"></video>
+      </div>
+      <div class="cs-notes">Liquidation math is simplified; fees and maintenance margin make liquidation come sooner. Real move: Binance BTCUSDT, Dec 2 1h high 60,751 to Dec 4 1h low 42,000 (UTC).</div>
+    </div>
+
     <div class="sub">When It Goes Wrong — The Math</div>
     <div class="g3">
       <div class="card" style="border-top:3px solid var(--red);"><div class="card-l">10x Leverage</div><div style="font-family:var(--FD);font-size:34px;font-weight:900;color:var(--red);">−10% = $0</div><div style="font-size:23px;color:var(--text2);line-height:1.7;margin-top:8px;">You control $10,000 with $1,000 margin. Bitcoin drops 10%. Position loses $1,000 — exactly your collateral. <strong style="color:var(--red);">Exchange auto-sells. You receive nothing.</strong></div></div>
@@ -870,6 +890,16 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
       <div class="co-t" style="font-weight:400;">The funding rate applies equally to every participant on the paying side — retail, hedge fund, or institution. A hedge fund holding a long perp pays the exact same 0.05% per 8 hours that a retail trader does. The rate does not discriminate by account size or sophistication.<br><br>
       What differs is <strong style="color:var(--text);">awareness, strategy, and positioning</strong>. Institutions running funding arbitrage are simultaneously short the perp — so they <em>collect</em> the rate retail pays, netting it as pure yield. Retail longs, holding directionally with no hedge, absorb the full cost. In 2024, BTC aggregate funding rates across major exchanges remained positive for 339 out of 365 days — only 26 days negative for the entire year, per CoinGecko's State of Crypto Perpetuals report sourced from CoinGlass. At a typical rate of 0.01% per 8 hours (the Binance default), that is approximately 10.95% annually — silently deducted from every leveraged long. During peak periods, rates pushed far higher. Most retail traders holding leveraged longs have no idea this fee is continuously eroding their position. Institutions built the strategy to harvest it.</div>
     </div>
+    <!-- VIDEO: THE FUNDING ENGINE IN MOTION -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">The Funding Engine in Motion</div>
+      <p class="bt">How funding pulls the perp back toward spot, what it costs a leveraged long over a year, and 100 real funding prints from OKX.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video class="mm-video" src="media/module-04-funding-engine.mp4" poster="media/module-04-funding-engine-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Animated funding mechanism with real OKX funding history"></video>
+      </div>
+      <div class="cs-notes">Data: OKX BTC-USDT perpetual funding rate history (realized), Nov 5 – Dec 8, 2026. Perp-vs-spot graphic is illustrative; cost example assumes a constant 0.01% rate.</div>
+    </div>
+
     <div class="sub">Why You Must Read Funding Rate Over Time — Not Just Right Now</div>
     <p class="bt">A single snapshot of the current funding rate tells you very little. What it tells you — and <strong>only</strong> what it tells you — is whether the current move is being powered primarily by leverage or by genuine spot demand. That single insight has one practical application: <strong>treat the move with appropriate caution in both directions.</strong></p>
     <p class="bt">A leverage-powered move can continue far longer and go far higher than fundamentals justify. It can also unwind faster and harder than a spot-driven move when it does turn. Elevated funding does not tell you when or which direction. It tells you the structure underneath has a higher leverage component — and leverage amplifies moves in both directions when positions are forced to close.</p>
@@ -920,6 +950,16 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
       <div class="co-l">The Key Insight</div>
       <div class="co-t">The hedge fund is simultaneously LONG Bitcoin (via ETF) and SHORT Bitcoin futures (via CME). The two positions cancel each other out — they have zero exposure to Bitcoin's price direction. All they collect is the $1,000 spread — guaranteed at the moment of entry, regardless of what Bitcoin does.</div>
     </div>
+    <!-- VIDEO: THE BASIS TRADE IN MOTION -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">The Basis Trade in Motion</div>
+      <p class="bt">Both legs move with price. The net does not.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video class="mm-video" src="media/module-05-basis-trade.mp4" poster="media/module-05-basis-trade-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Animated basis trade showing both legs and the net"></video>
+      </div>
+      <div class="cs-notes">Illustrative: $100,000 spot, $101,000 one-month future, values at expiry. Ignores fees, financing and margin costs.</div>
+    </div>
+
     <div class="sub">The Proof — Three Scenarios, Same Result</div>
     <div class="g3">
       <div class="ob"><div class="os">BTC GOES TO $105,000</div><div style="font-size:21px;margin-bottom:4px;color:#3b82f6;">ETF long: <strong>+$5,000</strong></div><div style="font-size:21px;margin-bottom:4px;color:#a855f7;">CME short: <strong>−$4,000</strong></div><div class="on">Net: +$1,000 ✓</div></div>
@@ -953,6 +993,16 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
   <div class="bd">
     <div class="sub">The Three Conditions for a Cascade</div>
     <p class="bt">Cascades don't happen randomly. Three conditions must align: <span class="hl">(1) extreme leverage has built up on one side</span>, <span class="hl">(2) the order book is thin</span> on the opposing side, and <span class="hl">(3) a trigger event occurs</span>. When these three meet, the leverage structure unwinds automatically and violently. The trigger doesn't cause the move. The leverage was always the cause. The trigger just lights the fuse — and the direction of the fuse determines whether you get a crash or a squeeze.</p>
+    <!-- VIDEO: THE CASCADE IN MOTION -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">The Cascade in Motion</div>
+      <p class="bt">The engine step by step on an order book, then a real cascade: Dec 4, 2026, with Binance taker volume and OKX open interest.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video class="mm-video" src="media/module-06-liquidation-cascade.mp4" poster="media/module-06-liquidation-cascade-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Animated liquidation cascade and the real Dec 4, 2026 cascade"></video>
+      </div>
+      <div class="cs-notes">Data: Binance BTCUSDT spot 15m candles with taker buy/sell volume; OKX BTC-USDT perpetual open interest (hourly readings). Liquidation totals are not in this data. Order-book graphics are illustrative.</div>
+    </div>
+
     <div class="sub">Step by Step — Click to Expand</div>
     <div id="cs"></div>
     <div class="sub">The Two Directions — Same Engine</div>
@@ -1211,13 +1261,19 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
       <div class="sub">Who Actually Moves Price? Market vs Limit Orders</div>
       <p class="bt">Market orders pick the direction. Limit orders decide how far price can go. This video walks through the mechanics, then shows two real BTC moves from Nov 30 and Dec 3, 2026: a sweep that got absorbed, and a sweep that broke the range.</p>
       <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
-        <video id="mvl-video" src="media/market-vs-limit-orders.mp4" poster="media/market-vs-limit-orders-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Market vs limit orders, with two real BTC moves from Nov 30 and Dec 3, 2026"></video>
+        <video class="mm-video" src="media/market-vs-limit-orders.mp4" poster="media/market-vs-limit-orders-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Market vs limit orders, with two real BTC moves from Nov 30 and Dec 3, 2026"></video>
       </div>
       <div class="cs-notes">Data: Binance BTCUSDT spot candles with taker buy/sell volume (1h and 15m, UTC). Order-book graphics are illustrative, because historical book depth is not in candle data. Research: Cont, Kukanov &amp; Stoikov (2014); Silantyev (2019).</div>
-      <script>
-      (function(){var v=document.getElementById('mvl-video');if(!v||!('IntersectionObserver' in window))return;
-      new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>0.6){var p=v.play();if(p&&p.catch)p.catch(function(){});}else if(!v.paused){v.pause();}});},{threshold:[0,0.6]}).observe(v);})();
-      </script>
+    </div>
+
+    <!-- VIDEO: FROM ORDER BOOK TO CANDLE -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">From Order Book to Candle</div>
+      <p class="bt">How a liquidity sweep becomes one candle, a real fair value gap from Dec 3, 2026, and what an order block marks.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video class="mm-video" src="media/module-10-book-to-candle.mp4" poster="media/module-10-book-to-candle-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Animated sweep, fair value gap and order block"></video>
+      </div>
+      <div class="cs-notes">Data: Binance BTCUSDT spot 15m and 1h candles, Dec 3, 2026 (UTC). Order-book and order-block graphics are illustrative.</div>
     </div>
 
     <!-- CASE STUDY: OCT 14 2026 BTC SHORT -->
@@ -1921,6 +1977,16 @@ body{background:var(--black);color:var(--text);font-family:var(--FB);font-size:1
         <div style="font-family:var(--FD);font-size:23px;font-weight:800;color:var(--orange);text-transform:uppercase;margin-bottom:10px;">Liquidity Sweeps</div>
         <div style="font-size:23px;color:var(--text2);line-height:1.75;">The logic is identical on every timeframe. A 1-minute sweep targets a stop cluster below a 1-minute swing low. A weekly sweep targets stops below a monthly level. The mechanism — identify resting orders, create the move to trigger them, absorb the flush — is the same at every scale.</div>
       </div>
+    </div>
+
+    <!-- VIDEO: ONE MOVE, THREE RESOLUTIONS -->
+    <div class="mvl-wrap" style="margin:34px 0 8px;">
+      <div class="sub">One Move, Three Resolutions</div>
+      <p class="bt">The same Dec 3, 2026 drop on the 1-hour, 15-minute and 1-minute charts.</p>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:10px;margin:16px 0 8px;">
+        <video class="mm-video" src="media/module-07-fractal-nature.mp4" poster="media/module-07-fractal-nature-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%;height:auto;border-radius:8px;" aria-label="Zoom from 1h to 15m to 1m on a real BTC move"></video>
+      </div>
+      <div class="cs-notes">Data: Binance BTCUSDT spot candles, 1h / 15m / 1m, Dec 2–3, 2026 (UTC).</div>
     </div>
 
     <div class="sub">What Creates the Fractal — The Participant Hierarchy</div>
@@ -3791,6 +3857,9 @@ function ciLevRender(v){
 })();
 
 calcUpdate();
+</script>
+<script>
+(function(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&e.intersectionRatio>0.6){var p=v.play();if(p&&p.catch)p.catch(function(){});}else if(!v.paused){v.pause();}});},{threshold:[0,0.6]});document.querySelectorAll('video.mm-video').forEach(function(v){io.observe(v);});})();
 </script>
 </body>
 </html>
